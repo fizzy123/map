@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Content Interaction - Tapspace Features</title>
+
+  <!-- Disable user scalability to override native touch gestures. -->
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+  <link rel="stylesheet" href="static/index.css">
+</head>
+<body>
+  <!-- A tapspace viewport -->
+  <div id="tapspace" class="myspaceapp"></div>
+
+  <div id="auth-container" style="display: none">
+    <input id="auth" type="password">
+    <button id="edit-mode">E</button>
+    <button id="translate-mode">T</button>
+    <button id="scale-mode">S</button>
+    <button id="outline-toggle">O</button>
+  </div>
+
+  <!-- Import tapspace. -->
+  <script src="https://unpkg.com/tapspace@2.0.0-alpha.24/dist/tapspace.min.js"></script>
+
+  <!-- Your code -->
+  <script src="static/init.js"></script>
+  <script src="static/load.js"></script>
+  <script src="static/auth.js"></script>
+</body>
+</html>
